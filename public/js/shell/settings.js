@@ -1444,6 +1444,7 @@ function about(page, ctx) {
   // The version running, and under it, only while a newer one is ready on this device, a row saying so with Reload (shell/new-version.js:
   // nothing else anywhere says it). Add to Home Screen: this device's steps (or the browser's own install button) on a page of its own.
   const rows = () => [
+    ui.listRow({ title: "Study resources", href: "/resources" }),
     ui.listRow({ title: "Privacy", href: "/privacy" }),
     ui.listRow({ title: "Terms", href: "/terms" }),
     ui.listRow({ title: "Version", value: appVersion() }),
