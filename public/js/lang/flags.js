@@ -12,7 +12,7 @@ export const FLAGS = {
   nl: "nl",
   af: "za",
   de: "de",
-  es: "es",
+  es: "mx", // this copy teaches Mexican Spanish
   fr: "fr",
   it: "it",
   pt: "br",
