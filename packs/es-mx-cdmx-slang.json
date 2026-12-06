@@ -1,0 +1,3746 @@
+{
+ "format": "lexicommons-pack",
+ "version": 2,
+ "id": "es-mx-cdmx-slang",
+ "name": "CDMX slang",
+ "about": "How friends really talk in Mexico City: 50 everyday slang words and expressions, each in a sentence you'd hear in CDMX. Informal throughout; no mames, qué pedo and al chile are crude, so save them for close friends.",
+ "language": "es",
+ "from": "en",
+ "topics": {
+  "talk": "Everyday talk",
+  "people": "Family & people",
+  "food": "Food & drink",
+  "out": "Out and about",
+  "work": "Work & school",
+  "feelings": "Feelings & opinions",
+  "shopping": "Shopping & money",
+  "free": "Free time",
+  "plans": "Plans & weather",
+  "health": "Health & the body"
+ },
+ "words": {
+  "güey": "dude",
+  "chido": "cool",
+  "padre": "father; cool, great in qué padre",
+  "neta": "truth; honestly in la neta",
+  "chamba": "work, job",
+  "chambear": "to work",
+  "lana": "money; wool",
+  "varo": "money, cash",
+  "chela": "beer",
+  "fresa": "preppy, snobby; strawberry",
+  "ahorita": "in a bit; right now",
+  "chilango": "from Mexico City",
+  "cuate": "buddy",
+  "carnal": "bro, close friend",
+  "chavo": "young guy",
+  "chamaco": "kid",
+  "pesero": "microbus",
+  "chafa": "cheap, low quality",
+  "gacho": "mean, unfair",
+  "hueva": "laziness; what a drag in qué hueva",
+  "crudo": "hungover; raw",
+  "chorro": "stream; a lot in un chorro",
+  "cañón": "cannon; tough in está cañón",
+  "bronca": "problem; fight",
+  "chance": "maybe; a chance",
+  "oso": "bear; embarrassment in qué oso",
+  "agüitado": "bummed, down",
+  "rifarse": "to nail it, to do really well",
+  "platicar": "to chat",
+  "botana": "snacks",
+  "antro": "club, nightclub",
+  "chamarra": "jacket",
+  "güero": "light-haired person; customer",
+  "tianguis": "street market",
+  "checar": "to check",
+  "colonia": "neighborhood",
+  "camión": "bus",
+  "porfa": "please, casual",
+  "prepa": "high school",
+  "celular": "cell phone",
+  "junta": "meeting"
+ },
+ "chunks": {
+  "que-onda": {
+   "text": "¿Qué onda?",
+   "en": "What's up?",
+   "about": "The everyday hello between friends in CDMX. Literally: what wave?"
+  },
+  "guey": {
+   "text": "güey",
+   "en": "dude",
+   "about": "Also spelled wey. Friends say it all the time; said to a stranger it can sound rude."
+  },
+  "chido": {
+   "text": "chido",
+   "en": "cool",
+   "about": "Good, nice or fun. Bien chido: really cool."
+  },
+  "que-padre": {
+   "text": "¡Qué padre!",
+   "en": "How cool!",
+   "about": "Padre means father, but qué padre means how great."
+  },
+  "neta": {
+   "text": "la neta",
+   "en": "the truth; honestly",
+   "about": "¿Neta? asks: really? La neta at the start of a sentence means honestly."
+  },
+  "no-manches": {
+   "text": "¡No manches!",
+   "en": "No way!",
+   "about": "Surprise or disbelief. Fine to say almost anywhere."
+  },
+  "no-mames": {
+   "text": "¡No mames!",
+   "en": "No way!",
+   "about": "The crude version of no manches. Only with close friends."
+  },
+  "chamba": {
+   "text": "la chamba",
+   "en": "work, the job",
+   "about": "Chambear: to work."
+  },
+  "lana": {
+   "text": "lana",
+   "en": "money",
+   "about": "Literally wool."
+  },
+  "varo": {
+   "text": "varo",
+   "en": "money, cash",
+   "about": "No traigo varo: I don't have cash on me."
+  },
+  "chela": {
+   "text": "una chela",
+   "en": "a beer",
+   "about": "Very common among friends."
+  },
+  "aguas": {
+   "text": "¡Aguas!",
+   "en": "Watch out!",
+   "about": "A warning shout, like heads up!"
+  },
+  "fresa": {
+   "text": "fresa",
+   "en": "preppy, snobby",
+   "about": "Literally strawberry: someone posh or stuck-up."
+  },
+  "ahorita": {
+   "text": "ahorita",
+   "en": "in a bit; right now",
+   "about": "Can mean now or much later. Ahorita no is a polite no."
+  },
+  "mande": {
+   "text": "¿Mande?",
+   "en": "Sorry? Pardon?",
+   "about": "The polite Mexican way to ask someone to repeat. Say it instead of ¿qué?"
+  },
+  "orale": {
+   "text": "¡Órale!",
+   "en": "Wow! OK! Come on!",
+   "about": "Surprise, agreement or encouragement, depending on the tone."
+  },
+  "sale": {
+   "text": "sale",
+   "en": "OK, deal",
+   "about": "Agreeing to a plan."
+  },
+  "va": {
+   "text": "va",
+   "en": "OK, sounds good",
+   "about": "Short for sounds good. Also: va que va."
+  },
+  "chilango": {
+   "text": "chilango",
+   "en": "from Mexico City",
+   "about": "A person from CDMX. Chilanga for a woman."
+  },
+  "cuate": {
+   "text": "cuate",
+   "en": "buddy",
+   "about": "A good friend. Cuata for a woman."
+  },
+  "carnal": {
+   "text": "carnal",
+   "en": "bro, close friend",
+   "about": "Like a brother. Also just a friendly way to address a guy."
+  },
+  "chavo": {
+   "text": "chavo",
+   "en": "young guy",
+   "about": "Chava: young woman. Los chavos: young people."
+  },
+  "chamaco": {
+   "text": "chamaco",
+   "en": "kid",
+   "about": "A child or a youngster. Chamaca for a girl."
+  },
+  "pesero": {
+   "text": "el pesero",
+   "en": "the microbus",
+   "about": "The green-and-white minibuses of CDMX. Also called micro."
+  },
+  "chafa": {
+   "text": "chafa",
+   "en": "cheap, low quality",
+   "about": "Poorly made, or lame."
+  },
+  "que-gacho": {
+   "text": "¡Qué gacho!",
+   "en": "How mean! That sucks.",
+   "about": "Gacho: mean, ugly or unfair."
+  },
+  "que-hueva": {
+   "text": "¡Qué hueva!",
+   "en": "What a drag!",
+   "about": "Hueva: laziness. Slightly crude, but very common."
+  },
+  "estar-crudo": {
+   "text": "estar crudo",
+   "en": "to be hungover",
+   "about": "La cruda: the hangover."
+  },
+  "un-chorro": {
+   "text": "un chorro",
+   "en": "a lot, tons",
+   "about": "Literally a stream. Un chorro de gente: tons of people."
+  },
+  "como-ves": {
+   "text": "¿Cómo ves?",
+   "en": "What do you think?",
+   "about": "Asking for someone's opinion on a plan."
+  },
+  "esta-canon": {
+   "text": "está cañón",
+   "en": "it's tough, it's intense",
+   "about": "Literally it's a cannon."
+  },
+  "me-late": {
+   "text": "me late",
+   "en": "I like it; sounds good to me",
+   "about": "Literally it beats to me."
+  },
+  "me-cae-bien": {
+   "text": "me cae bien",
+   "en": "I like him, I like her",
+   "about": "For people: whether you get along. Me cae mal: I don't like him."
+  },
+  "ni-modo": {
+   "text": "ni modo",
+   "en": "oh well",
+   "about": "Accepting what you can't change."
+  },
+  "de-pelos": {
+   "text": "de pelos",
+   "en": "great, awesome",
+   "about": "Literally of hairs."
+  },
+  "no-hay-bronca": {
+   "text": "no hay bronca",
+   "en": "no problem",
+   "about": "Bronca: a problem, or a fight."
+  },
+  "al-chile": {
+   "text": "al chile",
+   "en": "honestly, for real",
+   "about": "Very informal, a little crude. Literally to the chili."
+  },
+  "chance": {
+   "text": "chance",
+   "en": "maybe",
+   "about": "Chance y llueve: it might rain. Chance also means a chance."
+  },
+  "jalas": {
+   "text": "¿Jalas?",
+   "en": "Are you in?",
+   "about": "From jalar, to pull. Jalar also means to work: ¿dónde jalas?"
+  },
+  "que-oso": {
+   "text": "¡Qué oso!",
+   "en": "How embarrassing!",
+   "about": "Literally what a bear. Hacer el oso: to embarrass yourself."
+  },
+  "ya-valio": {
+   "text": "ya valió",
+   "en": "it's ruined, too late",
+   "about": "Something went wrong and there's no fixing it."
+  },
+  "me-vale": {
+   "text": "me vale",
+   "en": "I don't care",
+   "about": "Me vale madre is the crude, stronger version."
+  },
+  "aguitado": {
+   "text": "agüitado",
+   "en": "bummed, down",
+   "about": "Sad or discouraged. Agüitarse: to get bummed."
+  },
+  "te-rifaste": {
+   "text": "te rifaste",
+   "en": "you nailed it",
+   "about": "Rifarse: to do something really well."
+  },
+  "platicar": {
+   "text": "platicar",
+   "en": "to chat",
+   "about": "Mexicans say platicar where Spain says charlar."
+  },
+  "botana": {
+   "text": "la botana",
+   "en": "snacks",
+   "about": "Snacks to share, often with drinks."
+  },
+  "antro": {
+   "text": "el antro",
+   "en": "the club",
+   "about": "A nightclub or bar for going out."
+  },
+  "chamarra": {
+   "text": "la chamarra",
+   "en": "the jacket",
+   "about": "Mexico's word for jacket."
+  },
+  "guero": {
+   "text": "güero",
+   "en": "light-haired person; customer",
+   "about": "Vendors call customers güero or güera to be friendly, whatever they look like."
+  },
+  "tianguis": {
+   "text": "el tianguis",
+   "en": "the street market",
+   "about": "A weekly open-air market. From Nahuatl."
+  },
+  "checar": {
+   "text": "checar",
+   "en": "to check",
+   "about": "Mexico's everyday verb for checking something."
+  },
+  "que-pedo": {
+   "text": "¿Qué pedo?",
+   "en": "What's up? What's the problem?",
+   "about": "Crude: only with close friends. Literally what fart."
+  }
+ },
+ "patterns": {},
+ "items": [
+  {
+   "id": "mx-que-onda",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "que-onda",
+    "guey"
+   ],
+   "words": [
+    [
+     "¿Qué"
+    ],
+    [
+     "onda,"
+    ],
+    [
+     "güey",
+     "güey"
+    ]
+   ],
+   "punct": "?",
+   "means": "What's up, dude?",
+   "literal": [
+    [
+     "What"
+    ],
+    [
+     "wave,"
+    ],
+    [
+     "dude"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2
+   ],
+   "moved": [],
+   "wrong": [
+    "¿Cuál onda, güey?",
+    "¿Qué onda es, güey?"
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "güey",
+     "mesa",
+     "agua"
+    ]
+   },
+   "text": "¿Qué onda, güey?"
+  },
+  {
+   "id": "mx-guey",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "guey"
+   ],
+   "words": [
+    [
+     "Güey,",
+     "güey"
+    ],
+    [
+     "ya"
+    ],
+    [
+     "llegué"
+    ]
+   ],
+   "punct": ".",
+   "means": "Dude, I'm here.",
+   "literal": [
+    [
+     "Dude,"
+    ],
+    [
+     "already",
+     true
+    ],
+    [
+     "I arrived"
+    ]
+   ],
+   "english": [
+    0,
+    2,
+    1
+   ],
+   "moved": [
+    "ya"
+   ],
+   "wrong": [
+    "Güey, ya llegar.",
+    "Güey, ya llegando."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Güey,",
+     "Mesa,",
+     "Libro,"
+    ]
+   },
+   "text": "Güey, ya llegué."
+  },
+  {
+   "id": "mx-chido",
+   "topic": "feelings",
+   "concepts": [],
+   "chunks": [
+    "chido"
+   ],
+   "words": [
+    [
+     "Está"
+    ],
+    [
+     "bien"
+    ],
+    [
+     "chido",
+     "chido"
+    ],
+    [
+     "tu"
+    ],
+    [
+     "carro"
+    ]
+   ],
+   "punct": ".",
+   "means": "Your car is really cool.",
+   "literal": [
+    [
+     "Is"
+    ],
+    [
+     "really"
+    ],
+    [
+     "cool"
+    ],
+    [
+     "your",
+     true
+    ],
+    [
+     "car",
+     true
+    ]
+   ],
+   "english": [
+    3,
+    4,
+    0,
+    1,
+    2
+   ],
+   "moved": [
+    "tu",
+    "carro"
+   ],
+   "wrong": [
+    "Está bien chida tu carro.",
+    "Está bien chidos tu carro."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "chido",
+     "triste",
+     "cerrado"
+    ]
+   },
+   "text": "Está bien chido tu carro."
+  },
+  {
+   "id": "mx-que-padre",
+   "topic": "feelings",
+   "concepts": [],
+   "chunks": [
+    "que-padre"
+   ],
+   "words": [
+    [
+     "¡Qué"
+    ],
+    [
+     "padre",
+     "padre"
+    ],
+    [
+     "está"
+    ],
+    [
+     "tu"
+    ],
+    [
+     "casa"
+    ]
+   ],
+   "punct": "!",
+   "means": "Your house is so nice!",
+   "literal": [
+    [
+     "How"
+    ],
+    [
+     "father"
+    ],
+    [
+     "is",
+     true
+    ],
+    [
+     "your"
+    ],
+    [
+     "house"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    3,
+    4,
+    2
+   ],
+   "moved": [
+    "está"
+   ],
+   "wrong": [
+    "¡Qué padre están tu casa!",
+    "¡Qué padra está tu casa!"
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "padre",
+     "mesa",
+     "tarde"
+    ]
+   },
+   "text": "¡Qué padre está tu casa!"
+  },
+  {
+   "id": "mx-neta",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "neta"
+   ],
+   "words": [
+    [
+     "¿Neta?",
+     "neta"
+    ],
+    [
+     "No"
+    ],
+    [
+     "te"
+    ],
+    [
+     "creo"
+    ]
+   ],
+   "punct": ".",
+   "means": "Really? I don't believe you.",
+   "literal": [
+    [
+     "Really?"
+    ],
+    [
+     "Not"
+    ],
+    [
+     "you",
+     true
+    ],
+    [
+     "I believe"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    3,
+    2
+   ],
+   "moved": [
+    "te"
+   ],
+   "wrong": [
+    "¿Neta? No te creer.",
+    "¿Neta? No creo te."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "¿Neta?",
+     "¿Mesa?",
+     "¿Agua?"
+    ]
+   },
+   "text": "¿Neta? No te creo."
+  },
+  {
+   "id": "mx-la-neta",
+   "topic": "feelings",
+   "concepts": [],
+   "chunks": [
+    "neta"
+   ],
+   "words": [
+    [
+     "La"
+    ],
+    [
+     "neta,",
+     "neta"
+    ],
+    [
+     "no"
+    ],
+    [
+     "me"
+    ],
+    [
+     "gusta"
+    ]
+   ],
+   "punct": ".",
+   "means": "Honestly, I don't like it.",
+   "literal": [
+    [
+     "The truth,"
+    ],
+    [
+     "not"
+    ],
+    [
+     "to me"
+    ],
+    [
+     "it pleases"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "La neta, no gusta me.",
+    "La neto, no me gusta."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "neta,",
+     "mesa,",
+     "tarde,"
+    ]
+   },
+   "text": "La neta, no me gusta."
+  },
+  {
+   "id": "mx-no-manches",
+   "topic": "feelings",
+   "concepts": [],
+   "chunks": [
+    "no-manches"
+   ],
+   "words": [
+    [
+     "¡No"
+    ],
+    [
+     "manches,"
+    ],
+    [
+     "ganaste"
+    ]
+   ],
+   "punct": "!",
+   "means": "No way, you won!",
+   "literal": [
+    [
+     "No way,"
+    ],
+    [
+     "you won"
+    ]
+   ],
+   "english": [
+    0,
+    1
+   ],
+   "moved": [],
+   "wrong": [
+    "¡No mancha, ganaste!",
+    "¡No manches, ganar!"
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "manches,",
+     "comes,",
+     "tomas,"
+    ]
+   },
+   "text": "¡No manches, ganaste!"
+  },
+  {
+   "id": "mx-no-mames",
+   "topic": "feelings",
+   "concepts": [],
+   "chunks": [
+    "no-mames",
+    "guey",
+    "neta"
+   ],
+   "words": [
+    [
+     "No"
+    ],
+    [
+     "mames,"
+    ],
+    [
+     "güey,",
+     "güey"
+    ],
+    [
+     "¿neta",
+     "neta"
+    ]
+   ],
+   "punct": "?",
+   "means": "No way, dude, really?",
+   "literal": [
+    [
+     "No way,"
+    ],
+    [
+     "dude,"
+    ],
+    [
+     "really"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2
+   ],
+   "moved": [],
+   "wrong": [
+    "No mama, güey, ¿neta?",
+    "No mames, güey, ¿neto?"
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "mames,",
+     "comes,",
+     "tomas,"
+    ]
+   },
+   "text": "No mames, güey, ¿neta?"
+  },
+  {
+   "id": "mx-chamba",
+   "topic": "work",
+   "concepts": [],
+   "chunks": [
+    "chamba"
+   ],
+   "words": [
+    [
+     "Tengo"
+    ],
+    [
+     "mucha"
+    ],
+    [
+     "chamba",
+     "chamba"
+    ],
+    [
+     "hoy"
+    ]
+   ],
+   "punct": ".",
+   "means": "I have a lot of work today.",
+   "literal": [
+    [
+     "I have"
+    ],
+    [
+     "a lot of"
+    ],
+    [
+     "work"
+    ],
+    [
+     "today"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "moved": [],
+   "wrong": [
+    "Tengo mucho chamba hoy.",
+    "Tengo muchas chamba hoy."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "chamba",
+     "cama",
+     "puerta"
+    ]
+   },
+   "text": "Tengo mucha chamba hoy."
+  },
+  {
+   "id": "mx-chambear",
+   "topic": "work",
+   "concepts": [],
+   "chunks": [
+    "chamba"
+   ],
+   "words": [
+    [
+     "Mañana"
+    ],
+    [
+     "no"
+    ],
+    [
+     "voy"
+    ],
+    [
+     "a"
+    ],
+    [
+     "chambear",
+     "chambear"
+    ]
+   ],
+   "punct": ".",
+   "means": "I'm not going to work tomorrow.",
+   "literal": [
+    [
+     "Tomorrow"
+    ],
+    [
+     "not"
+    ],
+    [
+     "I go"
+    ],
+    [
+     "to"
+    ],
+    [
+     "work"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Mañana no voy a chambeo.",
+    "Mañana no voy chambear."
+   ],
+   "gap": {
+    "index": 4,
+    "options": [
+     "chambear",
+     "mesa",
+     "libro"
+    ]
+   },
+   "text": "Mañana no voy a chambear."
+  },
+  {
+   "id": "mx-lana",
+   "topic": "shopping",
+   "concepts": [],
+   "chunks": [
+    "lana",
+    "guey"
+   ],
+   "words": [
+    [
+     "No"
+    ],
+    [
+     "tengo"
+    ],
+    [
+     "lana,",
+     "lana"
+    ],
+    [
+     "güey",
+     "güey"
+    ]
+   ],
+   "punct": ".",
+   "means": "I've got no money, dude.",
+   "literal": [
+    [
+     "Not",
+     true
+    ],
+    [
+     "I have"
+    ],
+    [
+     "money,"
+    ],
+    [
+     "dude"
+    ]
+   ],
+   "english": [
+    1,
+    0,
+    2,
+    3
+   ],
+   "moved": [
+    "No"
+   ],
+   "wrong": [
+    "No tengo lano, güey.",
+    "No tener lana, güey."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "lana,",
+     "mesa,",
+     "puerta,"
+    ]
+   },
+   "text": "No tengo lana, güey."
+  },
+  {
+   "id": "mx-varo",
+   "topic": "shopping",
+   "concepts": [],
+   "chunks": [
+    "varo"
+   ],
+   "words": [
+    [
+     "¿Traes"
+    ],
+    [
+     "varo?",
+     "varo"
+    ],
+    [
+     "Yo"
+    ],
+    [
+     "no"
+    ],
+    [
+     "traigo"
+    ]
+   ],
+   "punct": ".",
+   "means": "Do you have cash on you? I don't.",
+   "literal": [
+    [
+     "You bring"
+    ],
+    [
+     "money?"
+    ],
+    [
+     "I"
+    ],
+    [
+     "not"
+    ],
+    [
+     "I bring"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "¿Traes varo? Yo no trae.",
+    "¿Traer varo? Yo no traigo."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "varo?",
+     "mesa?",
+     "libro?"
+    ]
+   },
+   "text": "¿Traes varo? Yo no traigo."
+  },
+  {
+   "id": "mx-chela",
+   "topic": "food",
+   "concepts": [],
+   "chunks": [
+    "chela"
+   ],
+   "words": [
+    [
+     "Vamos"
+    ],
+    [
+     "por"
+    ],
+    [
+     "unas"
+    ],
+    [
+     "chelas",
+     "chela"
+    ]
+   ],
+   "punct": ".",
+   "means": "Let's go get some beers.",
+   "literal": [
+    [
+     "Let's go"
+    ],
+    [
+     "for"
+    ],
+    [
+     "some"
+    ],
+    [
+     "beers"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "moved": [],
+   "wrong": [
+    "Vamos por unos chelas.",
+    "Vamos por una chelas."
+   ],
+   "gap": {
+    "index": 3,
+    "options": [
+     "chelas",
+     "horas",
+     "palabras"
+    ]
+   },
+   "text": "Vamos por unas chelas."
+  },
+  {
+   "id": "mx-aguas",
+   "topic": "out",
+   "concepts": [],
+   "chunks": [
+    "aguas"
+   ],
+   "words": [
+    [
+     "¡Aguas!"
+    ],
+    [
+     "Viene"
+    ],
+    [
+     "un"
+    ],
+    [
+     "carro"
+    ]
+   ],
+   "punct": ".",
+   "means": "Watch out! A car's coming.",
+   "literal": [
+    [
+     "Watch out!"
+    ],
+    [
+     "comes",
+     true
+    ],
+    [
+     "a"
+    ],
+    [
+     "car"
+    ]
+   ],
+   "english": [
+    0,
+    2,
+    3,
+    1
+   ],
+   "moved": [
+    "Viene"
+   ],
+   "wrong": [
+    "¡Aguas! Viene una carro.",
+    "¡Aguas! Vienen un carro."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "¡Aguas!",
+     "¡Hola!",
+     "¡Gracias!"
+    ]
+   },
+   "text": "¡Aguas! Viene un carro."
+  },
+  {
+   "id": "mx-fresa",
+   "topic": "people",
+   "concepts": [],
+   "chunks": [
+    "fresa"
+   ],
+   "words": [
+    [
+     "Tu"
+    ],
+    [
+     "prima"
+    ],
+    [
+     "es"
+    ],
+    [
+     "bien"
+    ],
+    [
+     "fresa",
+     "fresa"
+    ]
+   ],
+   "punct": ".",
+   "means": "Your cousin is really preppy.",
+   "literal": [
+    [
+     "Your"
+    ],
+    [
+     "cousin"
+    ],
+    [
+     "is"
+    ],
+    [
+     "really"
+    ],
+    [
+     "preppy"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "moved": [],
+   "wrong": [
+    "Tu prima es bien fresos.",
+    "Tu prima son bien fresa."
+   ],
+   "gap": {
+    "index": 4,
+    "options": [
+     "fresa",
+     "cerrado",
+     "roto"
+    ]
+   },
+   "text": "Tu prima es bien fresa."
+  },
+  {
+   "id": "mx-ahorita",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "ahorita"
+   ],
+   "words": [
+    [
+     "Ahorita",
+     "ahorita"
+    ],
+    [
+     "vengo"
+    ]
+   ],
+   "punct": ".",
+   "means": "I'll be right back.",
+   "literal": [
+    [
+     "In a bit",
+     true
+    ],
+    [
+     "I come"
+    ]
+   ],
+   "english": [
+    1,
+    0
+   ],
+   "moved": [
+    "Ahorita"
+   ],
+   "wrong": [
+    "Ahorita venir.",
+    "Ahorita vengos."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Ahorita",
+     "Mesa",
+     "Libro"
+    ]
+   },
+   "text": "Ahorita vengo."
+  },
+  {
+   "id": "mx-ahorita-no",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "ahorita"
+   ],
+   "words": [
+    [
+     "Ahorita",
+     "ahorita"
+    ],
+    [
+     "no,"
+    ],
+    [
+     "gracias"
+    ]
+   ],
+   "punct": ".",
+   "means": "Not right now, thanks.",
+   "literal": [
+    [
+     "Right now"
+    ],
+    [
+     "not,"
+    ],
+    [
+     "thanks"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Ahorita nada, gracias.",
+    "Ahorita no, gracia."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Ahorita",
+     "Mesa",
+     "Libro"
+    ]
+   },
+   "text": "Ahorita no, gracias."
+  },
+  {
+   "id": "mx-mande",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "mande"
+   ],
+   "words": [
+    [
+     "¿Mande?"
+    ],
+    [
+     "No"
+    ],
+    [
+     "te"
+    ],
+    [
+     "oí"
+    ]
+   ],
+   "punct": ".",
+   "means": "Sorry? I didn't hear you.",
+   "literal": [
+    [
+     "Pardon?"
+    ],
+    [
+     "Not"
+    ],
+    [
+     "you",
+     true
+    ],
+    [
+     "I heard"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    3,
+    2
+   ],
+   "moved": [
+    "te"
+   ],
+   "wrong": [
+    "¿Mande? No te oír.",
+    "¿Mande? No oí te."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "¿Mande?",
+     "¿Mesa?",
+     "¿Libro?"
+    ]
+   },
+   "text": "¿Mande? No te oí."
+  },
+  {
+   "id": "mx-orale",
+   "topic": "feelings",
+   "concepts": [],
+   "chunks": [
+    "orale"
+   ],
+   "words": [
+    [
+     "¡Órale,"
+    ],
+    [
+     "qué"
+    ],
+    [
+     "rápido"
+    ]
+   ],
+   "punct": "!",
+   "means": "Wow, that was fast!",
+   "literal": [
+    [
+     "Wow,"
+    ],
+    [
+     "how"
+    ],
+    [
+     "fast"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2
+   ],
+   "moved": [],
+   "wrong": [
+    "¡Órale, cuál rápido!",
+    "¡Órale, cómo rápido!"
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "¡Órale,",
+     "¡Mesa,",
+     "¡Libro,"
+    ]
+   },
+   "text": "¡Órale, qué rápido!"
+  },
+  {
+   "id": "mx-sale",
+   "topic": "plans",
+   "concepts": [],
+   "chunks": [
+    "sale"
+   ],
+   "words": [
+    [
+     "Sale,"
+    ],
+    [
+     "nos"
+    ],
+    [
+     "vemos"
+    ],
+    [
+     "a"
+    ],
+    [
+     "las"
+    ],
+    [
+     "cinco"
+    ]
+   ],
+   "punct": ".",
+   "means": "OK, see you at five.",
+   "literal": [
+    [
+     "Deal,"
+    ],
+    [
+     "we see each other"
+    ],
+    [
+     "at"
+    ],
+    [
+     "the"
+    ],
+    [
+     "five"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "moved": [],
+   "wrong": [
+    "Sale, nos vemos a los cinco.",
+    "Sale, nos vemos en las cinco."
+   ],
+   "gap": {
+    "index": 5,
+    "options": [
+     "cinco",
+     "mesa",
+     "agua"
+    ]
+   },
+   "text": "Sale, nos vemos a las cinco."
+  },
+  {
+   "id": "mx-va",
+   "topic": "plans",
+   "concepts": [],
+   "chunks": [
+    "va",
+    "chela"
+   ],
+   "words": [
+    [
+     "Va,"
+    ],
+    [
+     "yo"
+    ],
+    [
+     "llevo"
+    ],
+    [
+     "las"
+    ],
+    [
+     "chelas",
+     "chela"
+    ]
+   ],
+   "punct": ".",
+   "means": "Sounds good, I'll bring the beers.",
+   "literal": [
+    [
+     "OK,"
+    ],
+    [
+     "I"
+    ],
+    [
+     "I bring"
+    ],
+    [
+     "the"
+    ],
+    [
+     "beers"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "moved": [],
+   "wrong": [
+    "Va, yo lleva las chelas.",
+    "Va, yo llevo los chelas."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "llevo",
+     "lleva",
+     "llevas"
+    ]
+   },
+   "text": "Va, yo llevo las chelas."
+  },
+  {
+   "id": "mx-chilango",
+   "topic": "people",
+   "concepts": [],
+   "chunks": [
+    "chilango"
+   ],
+   "words": [
+    [
+     "Soy"
+    ],
+    [
+     "chilango,",
+     "chilango"
+    ],
+    [
+     "de"
+    ],
+    [
+     "la"
+    ],
+    [
+     "Roma"
+    ]
+   ],
+   "punct": ".",
+   "means": "I'm from Mexico City, from the Roma neighborhood.",
+   "literal": [
+    [
+     "I am"
+    ],
+    [
+     "chilango,"
+    ],
+    [
+     "from"
+    ],
+    [
+     "the"
+    ],
+    [
+     "Roma"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "moved": [],
+   "wrong": [
+    "Estoy chilango, de la Roma.",
+    "Soy chilango, del la Roma."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "chilango,",
+     "mesa,",
+     "libro,"
+    ]
+   },
+   "text": "Soy chilango, de la Roma."
+  },
+  {
+   "id": "mx-cuate",
+   "topic": "people",
+   "concepts": [],
+   "chunks": [
+    "cuate"
+   ],
+   "words": [
+    [
+     "Es"
+    ],
+    [
+     "mi"
+    ],
+    [
+     "cuate",
+     "cuate"
+    ],
+    [
+     "de"
+    ],
+    [
+     "la"
+    ],
+    [
+     "prepa",
+     "prepa"
+    ]
+   ],
+   "punct": ".",
+   "means": "He's my buddy from high school.",
+   "literal": [
+    [
+     "He is"
+    ],
+    [
+     "my"
+    ],
+    [
+     "buddy"
+    ],
+    [
+     "from"
+    ],
+    [
+     "the"
+    ],
+    [
+     "high school"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "moved": [],
+   "wrong": [
+    "Es mis cuate de la prepa.",
+    "Está mi cuate de la prepa."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "cuate",
+     "mesa",
+     "llave"
+    ]
+   },
+   "text": "Es mi cuate de la prepa."
+  },
+  {
+   "id": "mx-carnal",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "carnal"
+   ],
+   "words": [
+    [
+     "¿Qué"
+    ],
+    [
+     "pasó,"
+    ],
+    [
+     "carnal",
+     "carnal"
+    ]
+   ],
+   "punct": "?",
+   "means": "What's up, bro?",
+   "literal": [
+    [
+     "What"
+    ],
+    [
+     "happened,"
+    ],
+    [
+     "bro"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2
+   ],
+   "moved": [],
+   "wrong": [
+    "¿Qué pasado, carnal?",
+    "¿Qué pasar, carnal?"
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "carnal",
+     "mesa",
+     "agua"
+    ]
+   },
+   "text": "¿Qué pasó, carnal?"
+  },
+  {
+   "id": "mx-chavo",
+   "topic": "people",
+   "concepts": [],
+   "chunks": [
+    "chavo"
+   ],
+   "words": [
+    [
+     "Ese"
+    ],
+    [
+     "chavo",
+     "chavo"
+    ],
+    [
+     "trabaja"
+    ],
+    [
+     "aquí"
+    ]
+   ],
+   "punct": ".",
+   "means": "That young guy works here.",
+   "literal": [
+    [
+     "That"
+    ],
+    [
+     "young guy"
+    ],
+    [
+     "works"
+    ],
+    [
+     "here"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "moved": [],
+   "wrong": [
+    "Esa chavo trabaja aquí.",
+    "Ese chavo trabajo aquí."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "chavo",
+     "libro",
+     "café"
+    ]
+   },
+   "text": "Ese chavo trabaja aquí."
+  },
+  {
+   "id": "mx-chamaco",
+   "topic": "people",
+   "concepts": [],
+   "chunks": [
+    "chamaco"
+   ],
+   "words": [
+    [
+     "Los"
+    ],
+    [
+     "chamacos",
+     "chamaco"
+    ],
+    [
+     "están"
+    ],
+    [
+     "jugando"
+    ],
+    [
+     "afuera"
+    ]
+   ],
+   "punct": ".",
+   "means": "The kids are playing outside.",
+   "literal": [
+    [
+     "The"
+    ],
+    [
+     "kids"
+    ],
+    [
+     "are"
+    ],
+    [
+     "playing"
+    ],
+    [
+     "outside"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "moved": [],
+   "wrong": [
+    "Las chamacos están jugando afuera.",
+    "Los chamacos están jugar afuera."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "chamacos",
+     "libros",
+     "cafés"
+    ]
+   },
+   "text": "Los chamacos están jugando afuera."
+  },
+  {
+   "id": "mx-pesero",
+   "topic": "out",
+   "concepts": [],
+   "chunks": [
+    "pesero"
+   ],
+   "words": [
+    [
+     "Me"
+    ],
+    [
+     "voy"
+    ],
+    [
+     "en"
+    ],
+    [
+     "pesero",
+     "pesero"
+    ]
+   ],
+   "punct": ".",
+   "means": "I'm taking the microbus.",
+   "literal": [
+    [
+     "Myself"
+    ],
+    [
+     "I go"
+    ],
+    [
+     "in"
+    ],
+    [
+     "microbus"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Me va en pesero.",
+    "Me vas en pesero."
+   ],
+   "gap": {
+    "index": 3,
+    "options": [
+     "pesero",
+     "mesa",
+     "café"
+    ]
+   },
+   "text": "Me voy en pesero."
+  },
+  {
+   "id": "mx-chafa",
+   "topic": "shopping",
+   "concepts": [],
+   "chunks": [
+    "chafa"
+   ],
+   "words": [
+    [
+     "Este"
+    ],
+    [
+     "cargador"
+    ],
+    [
+     "está"
+    ],
+    [
+     "bien"
+    ],
+    [
+     "chafa",
+     "chafa"
+    ]
+   ],
+   "punct": ".",
+   "means": "This charger is really cheap and crappy.",
+   "literal": [
+    [
+     "This"
+    ],
+    [
+     "charger"
+    ],
+    [
+     "is"
+    ],
+    [
+     "really"
+    ],
+    [
+     "junk"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "moved": [],
+   "wrong": [
+    "Esta cargador está bien chafa.",
+    "Este cargador es bien chafas."
+   ],
+   "gap": {
+    "index": 4,
+    "options": [
+     "chafa",
+     "feliz",
+     "listo"
+    ]
+   },
+   "text": "Este cargador está bien chafa."
+  },
+  {
+   "id": "mx-que-gacho",
+   "topic": "feelings",
+   "concepts": [],
+   "chunks": [
+    "que-gacho"
+   ],
+   "words": [
+    [
+     "¡Qué"
+    ],
+    [
+     "gacho,",
+     "gacho"
+    ],
+    [
+     "te"
+    ],
+    [
+     "dejaron"
+    ],
+    [
+     "plantado"
+    ]
+   ],
+   "punct": "!",
+   "means": "That's so mean, they stood you up!",
+   "literal": [
+    [
+     "How"
+    ],
+    [
+     "mean,"
+    ],
+    [
+     "you",
+     true
+    ],
+    [
+     "they left"
+    ],
+    [
+     "stood up"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    3,
+    2,
+    4
+   ],
+   "moved": [
+    "te"
+   ],
+   "wrong": [
+    "¡Qué gacho, te dejaron plantar!",
+    "¡Qué gacho, te dejaron plantando!"
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "gacho,",
+     "mesa,",
+     "libro,"
+    ]
+   },
+   "text": "¡Qué gacho, te dejaron plantado!"
+  },
+  {
+   "id": "mx-que-hueva",
+   "topic": "work",
+   "concepts": [],
+   "chunks": [
+    "que-hueva"
+   ],
+   "words": [
+    [
+     "¡Qué"
+    ],
+    [
+     "hueva",
+     "hueva"
+    ],
+    [
+     "ir"
+    ],
+    [
+     "a"
+    ],
+    [
+     "la"
+    ],
+    [
+     "junta",
+     "junta"
+    ]
+   ],
+   "punct": "!",
+   "means": "What a drag to go to the meeting!",
+   "literal": [
+    [
+     "What"
+    ],
+    [
+     "laziness"
+    ],
+    [
+     "to go"
+    ],
+    [
+     "to"
+    ],
+    [
+     "the"
+    ],
+    [
+     "meeting"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "moved": [],
+   "wrong": [
+    "¡Qué hueva voy a la junta!",
+    "¡Qué hueva ir a el junta!"
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "hueva",
+     "mesa",
+     "agua"
+    ]
+   },
+   "text": "¡Qué hueva ir a la junta!"
+  },
+  {
+   "id": "mx-crudo",
+   "topic": "health",
+   "concepts": [],
+   "chunks": [
+    "estar-crudo"
+   ],
+   "words": [
+    [
+     "Estoy"
+    ],
+    [
+     "bien"
+    ],
+    [
+     "crudo,",
+     "crudo"
+    ],
+    [
+     "no"
+    ],
+    [
+     "tomo"
+    ],
+    [
+     "nada"
+    ]
+   ],
+   "punct": ".",
+   "means": "I'm so hungover, I'm not drinking anything.",
+   "literal": [
+    [
+     "I am"
+    ],
+    [
+     "really"
+    ],
+    [
+     "hungover,"
+    ],
+    [
+     "not"
+    ],
+    [
+     "I drink"
+    ],
+    [
+     "nothing"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Soy bien crudo, no tomo nada.",
+    "Estoy bien crudo, no tomo algo."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "crudo,",
+     "mesa,",
+     "libro,"
+    ]
+   },
+   "text": "Estoy bien crudo, no tomo nada."
+  },
+  {
+   "id": "mx-un-chorro",
+   "topic": "out",
+   "concepts": [],
+   "chunks": [
+    "un-chorro"
+   ],
+   "words": [
+    [
+     "Había"
+    ],
+    [
+     "un"
+    ],
+    [
+     "chorro",
+     "chorro"
+    ],
+    [
+     "de"
+    ],
+    [
+     "gente"
+    ]
+   ],
+   "punct": ".",
+   "means": "There were tons of people.",
+   "literal": [
+    [
+     "There was"
+    ],
+    [
+     "a"
+    ],
+    [
+     "stream"
+    ],
+    [
+     "of"
+    ],
+    [
+     "people"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "moved": [],
+   "wrong": [
+    "Había una chorro de gente.",
+    "Había un chorro gente."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "chorro",
+     "libro",
+     "café"
+    ]
+   },
+   "text": "Había un chorro de gente."
+  },
+  {
+   "id": "mx-como-ves",
+   "topic": "plans",
+   "concepts": [],
+   "chunks": [
+    "como-ves"
+   ],
+   "words": [
+    [
+     "Vamos"
+    ],
+    [
+     "al"
+    ],
+    [
+     "cine,"
+    ],
+    [
+     "¿cómo"
+    ],
+    [
+     "ves"
+    ]
+   ],
+   "punct": "?",
+   "means": "Let's go to the movies, what do you think?",
+   "literal": [
+    [
+     "Let's go"
+    ],
+    [
+     "to the"
+    ],
+    [
+     "movies,"
+    ],
+    [
+     "how"
+    ],
+    [
+     "you see"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "moved": [],
+   "wrong": [
+    "Vamos a el cine, ¿cómo ves?",
+    "Vamos al cine, ¿cómo vez?"
+   ],
+   "gap": {
+    "index": 4,
+    "options": [
+     "ves",
+     "vez",
+     "ver"
+    ]
+   },
+   "text": "Vamos al cine, ¿cómo ves?"
+  },
+  {
+   "id": "mx-esta-canon",
+   "topic": "out",
+   "concepts": [],
+   "chunks": [
+    "esta-canon"
+   ],
+   "words": [
+    [
+     "Está"
+    ],
+    [
+     "cañón",
+     "cañón"
+    ],
+    [
+     "el"
+    ],
+    [
+     "tráfico"
+    ],
+    [
+     "hoy"
+    ]
+   ],
+   "punct": ".",
+   "means": "The traffic is brutal today.",
+   "literal": [
+    [
+     "Is"
+    ],
+    [
+     "brutal"
+    ],
+    [
+     "the",
+     true
+    ],
+    [
+     "traffic",
+     true
+    ],
+    [
+     "today"
+    ]
+   ],
+   "english": [
+    2,
+    3,
+    0,
+    1,
+    4
+   ],
+   "moved": [
+    "el",
+    "tráfico"
+   ],
+   "wrong": [
+    "Está cañona el tráfico hoy.",
+    "Están cañón el tráfico hoy."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "cañón",
+     "mesa",
+     "libro"
+    ]
+   },
+   "text": "Está cañón el tráfico hoy."
+  },
+  {
+   "id": "mx-me-late",
+   "topic": "plans",
+   "concepts": [],
+   "chunks": [
+    "me-late"
+   ],
+   "words": [
+    [
+     "Me"
+    ],
+    [
+     "late"
+    ],
+    [
+     "ese"
+    ],
+    [
+     "plan"
+    ]
+   ],
+   "punct": ".",
+   "means": "I like that plan.",
+   "literal": [
+    [
+     "To me"
+    ],
+    [
+     "it beats"
+    ],
+    [
+     "that"
+    ],
+    [
+     "plan"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Me lato ese plan.",
+    "Me late esa plan."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "late",
+     "mesa",
+     "libro"
+    ]
+   },
+   "text": "Me late ese plan."
+  },
+  {
+   "id": "mx-me-cae-bien",
+   "topic": "people",
+   "concepts": [],
+   "chunks": [
+    "me-cae-bien"
+   ],
+   "words": [
+    [
+     "Tu"
+    ],
+    [
+     "novia"
+    ],
+    [
+     "me"
+    ],
+    [
+     "cae"
+    ],
+    [
+     "bien"
+    ]
+   ],
+   "punct": ".",
+   "means": "I like your girlfriend.",
+   "literal": [
+    [
+     "Your"
+    ],
+    [
+     "girlfriend"
+    ],
+    [
+     "to me"
+    ],
+    [
+     "she falls"
+    ],
+    [
+     "well"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Tu novia me caes bien.",
+    "Tu novia me cae buena."
+   ],
+   "gap": {
+    "index": 3,
+    "options": [
+     "cae",
+     "come",
+     "toma"
+    ]
+   },
+   "text": "Tu novia me cae bien."
+  },
+  {
+   "id": "mx-ni-modo",
+   "topic": "feelings",
+   "concepts": [],
+   "chunks": [
+    "ni-modo"
+   ],
+   "words": [
+    [
+     "Ni"
+    ],
+    [
+     "modo,"
+    ],
+    [
+     "otro"
+    ],
+    [
+     "día"
+    ],
+    [
+     "será"
+    ]
+   ],
+   "punct": ".",
+   "means": "Oh well, another day then.",
+   "literal": [
+    [
+     "Not even"
+    ],
+    [
+     "way,"
+    ],
+    [
+     "another"
+    ],
+    [
+     "day"
+    ],
+    [
+     "it will be"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "moved": [],
+   "wrong": [
+    "Ni modo, otra día será.",
+    "Ni modo, otro día serás."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "modo,",
+     "mesa,",
+     "agua,"
+    ]
+   },
+   "text": "Ni modo, otro día será."
+  },
+  {
+   "id": "mx-de-pelos",
+   "topic": "free",
+   "concepts": [],
+   "chunks": [
+    "de-pelos"
+   ],
+   "words": [
+    [
+     "La"
+    ],
+    [
+     "fiesta"
+    ],
+    [
+     "estuvo"
+    ],
+    [
+     "de"
+    ],
+    [
+     "pelos"
+    ]
+   ],
+   "punct": ".",
+   "means": "The party was awesome.",
+   "literal": [
+    [
+     "The"
+    ],
+    [
+     "party"
+    ],
+    [
+     "was"
+    ],
+    [
+     "of"
+    ],
+    [
+     "hairs"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "moved": [],
+   "wrong": [
+    "La fiesta estuvo de pelo.",
+    "La fiesta estuvieron de pelos."
+   ],
+   "gap": {
+    "index": 4,
+    "options": [
+     "pelos",
+     "mesas",
+     "llaves"
+    ]
+   },
+   "text": "La fiesta estuvo de pelos."
+  },
+  {
+   "id": "mx-no-hay-bronca",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "no-hay-bronca"
+   ],
+   "words": [
+    [
+     "No"
+    ],
+    [
+     "hay"
+    ],
+    [
+     "bronca,",
+     "bronca"
+    ],
+    [
+     "yo"
+    ],
+    [
+     "te"
+    ],
+    [
+     "ayudo"
+    ]
+   ],
+   "punct": ".",
+   "means": "No problem, I'll help you.",
+   "literal": [
+    [
+     "Not"
+    ],
+    [
+     "there is"
+    ],
+    [
+     "problem,"
+    ],
+    [
+     "I"
+    ],
+    [
+     "you"
+    ],
+    [
+     "I help"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "No hay bronca, yo te ayuda.",
+    "No hay bronca, yo ayudo te."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "bronca,",
+     "mesa,",
+     "libro,"
+    ]
+   },
+   "text": "No hay bronca, yo te ayudo."
+  },
+  {
+   "id": "mx-al-chile",
+   "topic": "feelings",
+   "concepts": [],
+   "chunks": [
+    "al-chile"
+   ],
+   "words": [
+    [
+     "Al"
+    ],
+    [
+     "chile,"
+    ],
+    [
+     "no"
+    ],
+    [
+     "quiero"
+    ],
+    [
+     "ir"
+    ]
+   ],
+   "punct": ".",
+   "means": "Honestly, I don't want to go.",
+   "literal": [
+    [
+     "To the"
+    ],
+    [
+     "chili,"
+    ],
+    [
+     "not"
+    ],
+    [
+     "I want"
+    ],
+    [
+     "to go"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Al chile, no quiero voy.",
+    "Al chile, no quiere ir."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "chile,",
+     "mesa,",
+     "libro,"
+    ]
+   },
+   "text": "Al chile, no quiero ir."
+  },
+  {
+   "id": "mx-chance",
+   "topic": "plans",
+   "concepts": [],
+   "chunks": [
+    "chance"
+   ],
+   "words": [
+    [
+     "Chance",
+     "chance"
+    ],
+    [
+     "y"
+    ],
+    [
+     "llueve"
+    ],
+    [
+     "más"
+    ],
+    [
+     "tarde"
+    ]
+   ],
+   "punct": ".",
+   "means": "It might rain later.",
+   "literal": [
+    [
+     "Chance"
+    ],
+    [
+     "and"
+    ],
+    [
+     "it rains"
+    ],
+    [
+     "more"
+    ],
+    [
+     "late"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Chance y lloviendo más tarde.",
+    "Chance y llover más tarde."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Chance",
+     "Mesa",
+     "Libro"
+    ]
+   },
+   "text": "Chance y llueve más tarde."
+  },
+  {
+   "id": "mx-jalas",
+   "topic": "plans",
+   "concepts": [],
+   "chunks": [
+    "jalas"
+   ],
+   "words": [
+    [
+     "Vamos"
+    ],
+    [
+     "a"
+    ],
+    [
+     "la"
+    ],
+    [
+     "playa,"
+    ],
+    [
+     "¿jalas"
+    ]
+   ],
+   "punct": "?",
+   "means": "We're going to the beach, are you in?",
+   "literal": [
+    [
+     "We go"
+    ],
+    [
+     "to"
+    ],
+    [
+     "the"
+    ],
+    [
+     "beach,"
+    ],
+    [
+     "you pull"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "moved": [],
+   "wrong": [
+    "Vamos a el playa, ¿jalas?",
+    "Vamos a la playa, ¿jalar?"
+   ],
+   "gap": {
+    "index": 4,
+    "options": [
+     "¿jalas",
+     "¿mesas",
+     "¿libros"
+    ]
+   },
+   "text": "Vamos a la playa, ¿jalas?"
+  },
+  {
+   "id": "mx-que-oso",
+   "topic": "feelings",
+   "concepts": [],
+   "chunks": [
+    "que-oso"
+   ],
+   "words": [
+    [
+     "¡Qué"
+    ],
+    [
+     "oso!",
+     "oso"
+    ],
+    [
+     "Me"
+    ],
+    [
+     "caí"
+    ],
+    [
+     "en"
+    ],
+    [
+     "la"
+    ],
+    [
+     "calle"
+    ]
+   ],
+   "punct": ".",
+   "means": "How embarrassing! I fell in the street.",
+   "literal": [
+    [
+     "How"
+    ],
+    [
+     "bear!"
+    ],
+    [
+     "Myself"
+    ],
+    [
+     "I fell"
+    ],
+    [
+     "in"
+    ],
+    [
+     "the"
+    ],
+    [
+     "street"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "¡Qué oso! Me caíste en la calle.",
+    "¡Qué oso! Me caer en la calle."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "oso!",
+     "mesa!",
+     "libro!"
+    ]
+   },
+   "text": "¡Qué oso! Me caí en la calle."
+  },
+  {
+   "id": "mx-ya-valio",
+   "topic": "out",
+   "concepts": [],
+   "chunks": [
+    "ya-valio"
+   ],
+   "words": [
+    [
+     "Ya"
+    ],
+    [
+     "valió,"
+    ],
+    [
+     "se"
+    ],
+    [
+     "nos"
+    ],
+    [
+     "fue"
+    ],
+    [
+     "el"
+    ],
+    [
+     "camión",
+     "camión"
+    ]
+   ],
+   "punct": ".",
+   "means": "It's over, we missed the bus.",
+   "literal": [
+    [
+     "Already"
+    ],
+    [
+     "it was worth,"
+    ],
+    [
+     "itself"
+    ],
+    [
+     "to us"
+    ],
+    [
+     "it went"
+    ],
+    [
+     "the"
+    ],
+    [
+     "bus"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Ya valió, se nos fueron el camión.",
+    "Ya valió, se nos fue la camión."
+   ],
+   "gap": {
+    "index": 6,
+    "options": [
+     "camión",
+     "mesa",
+     "agua"
+    ]
+   },
+   "text": "Ya valió, se nos fue el camión."
+  },
+  {
+   "id": "mx-me-vale",
+   "topic": "feelings",
+   "concepts": [],
+   "chunks": [
+    "me-vale"
+   ],
+   "words": [
+    [
+     "Me"
+    ],
+    [
+     "vale"
+    ],
+    [
+     "lo"
+    ],
+    [
+     "que"
+    ],
+    [
+     "digan"
+    ]
+   ],
+   "punct": ".",
+   "means": "I don't care what they say.",
+   "literal": [
+    [
+     "To me"
+    ],
+    [
+     "it's worth"
+    ],
+    [
+     "what"
+    ],
+    [
+     "they say"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Me valgo lo que digan.",
+    "Me vale los que digan."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "vale",
+     "mesa",
+     "libro"
+    ]
+   },
+   "text": "Me vale lo que digan."
+  },
+  {
+   "id": "mx-aguitado",
+   "topic": "feelings",
+   "concepts": [],
+   "chunks": [
+    "aguitado"
+   ],
+   "words": [
+    [
+     "Anda"
+    ],
+    [
+     "agüitado",
+     "agüitado"
+    ],
+    [
+     "por"
+    ],
+    [
+     "el"
+    ],
+    [
+     "examen"
+    ]
+   ],
+   "punct": ".",
+   "means": "He's bummed about the exam.",
+   "literal": [
+    [
+     "He goes around"
+    ],
+    [
+     "bummed"
+    ],
+    [
+     "for"
+    ],
+    [
+     "the"
+    ],
+    [
+     "exam"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "moved": [],
+   "wrong": [
+    "Anda agüitado por la examen.",
+    "Andar agüitado por el examen."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "agüitado",
+     "cerrado",
+     "roto"
+    ]
+   },
+   "text": "Anda agüitado por el examen."
+  },
+  {
+   "id": "mx-te-rifaste",
+   "topic": "food",
+   "concepts": [],
+   "chunks": [
+    "te-rifaste"
+   ],
+   "words": [
+    [
+     "¡Te"
+    ],
+    [
+     "rifaste",
+     "rifarse"
+    ],
+    [
+     "con"
+    ],
+    [
+     "la"
+    ],
+    [
+     "comida"
+    ]
+   ],
+   "punct": "!",
+   "means": "You nailed it with the food!",
+   "literal": [
+    [
+     "Yourself"
+    ],
+    [
+     "you raffled"
+    ],
+    [
+     "with"
+    ],
+    [
+     "the"
+    ],
+    [
+     "food"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "¡Te rifaste con el comida!",
+    "¡Te rifar con la comida!"
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "rifaste",
+     "mesa",
+     "libro"
+    ]
+   },
+   "text": "¡Te rifaste con la comida!"
+  },
+  {
+   "id": "mx-platicar",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "platicar"
+   ],
+   "words": [
+    [
+     "Ven,"
+    ],
+    [
+     "vamos"
+    ],
+    [
+     "a"
+    ],
+    [
+     "platicar",
+     "platicar"
+    ],
+    [
+     "un"
+    ],
+    [
+     "rato"
+    ]
+   ],
+   "punct": ".",
+   "means": "Come on, let's chat for a while.",
+   "literal": [
+    [
+     "Come,"
+    ],
+    [
+     "we go"
+    ],
+    [
+     "to"
+    ],
+    [
+     "chat"
+    ],
+    [
+     "a"
+    ],
+    [
+     "while"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "moved": [],
+   "wrong": [
+    "Ven, vamos a platico un rato.",
+    "Ven, vamos platicar un rato."
+   ],
+   "gap": {
+    "index": 3,
+    "options": [
+     "platicar",
+     "mesa",
+     "libro"
+    ]
+   },
+   "text": "Ven, vamos a platicar un rato."
+  },
+  {
+   "id": "mx-botana",
+   "topic": "food",
+   "concepts": [],
+   "chunks": [
+    "botana"
+   ],
+   "words": [
+    [
+     "Pásame"
+    ],
+    [
+     "la"
+    ],
+    [
+     "botana,",
+     "botana"
+    ],
+    [
+     "porfa",
+     "porfa"
+    ]
+   ],
+   "punct": ".",
+   "means": "Pass me the snacks, please.",
+   "literal": [
+    [
+     "Pass me"
+    ],
+    [
+     "the"
+    ],
+    [
+     "snacks,"
+    ],
+    [
+     "please"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "moved": [],
+   "wrong": [
+    "Pásame el botana, porfa.",
+    "Pásamos la botana, porfa."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "botana,",
+     "noche,",
+     "hora,"
+    ]
+   },
+   "text": "Pásame la botana, porfa."
+  },
+  {
+   "id": "mx-antro",
+   "topic": "free",
+   "concepts": [],
+   "chunks": [
+    "antro"
+   ],
+   "words": [
+    [
+     "El"
+    ],
+    [
+     "viernes"
+    ],
+    [
+     "vamos"
+    ],
+    [
+     "al"
+    ],
+    [
+     "antro",
+     "antro"
+    ]
+   ],
+   "punct": ".",
+   "means": "On Friday we're going to the club.",
+   "literal": [
+    [
+     "The"
+    ],
+    [
+     "Friday"
+    ],
+    [
+     "we go"
+    ],
+    [
+     "to the"
+    ],
+    [
+     "club"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "moved": [],
+   "wrong": [
+    "La viernes vamos al antro.",
+    "El viernes vamos a el antro."
+   ],
+   "gap": {
+    "index": 4,
+    "options": [
+     "antro",
+     "agua",
+     "mesa"
+    ]
+   },
+   "text": "El viernes vamos al antro."
+  },
+  {
+   "id": "mx-chamarra",
+   "topic": "plans",
+   "concepts": [],
+   "chunks": [
+    "chamarra"
+   ],
+   "words": [
+    [
+     "Llévate"
+    ],
+    [
+     "una"
+    ],
+    [
+     "chamarra,",
+     "chamarra"
+    ],
+    [
+     "hace"
+    ],
+    [
+     "frío"
+    ]
+   ],
+   "punct": ".",
+   "means": "Take a jacket, it's cold.",
+   "literal": [
+    [
+     "Take yourself"
+    ],
+    [
+     "a"
+    ],
+    [
+     "jacket,"
+    ],
+    [
+     "it makes"
+    ],
+    [
+     "cold"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Llévate un chamarra, hace frío.",
+    "Llévate una chamarra, hace fría."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "chamarra,",
+     "mesa,",
+     "hora,"
+    ]
+   },
+   "text": "Llévate una chamarra, hace frío."
+  },
+  {
+   "id": "mx-guero",
+   "topic": "shopping",
+   "concepts": [],
+   "chunks": [
+    "guero"
+   ],
+   "words": [
+    [
+     "¿Qué"
+    ],
+    [
+     "le"
+    ],
+    [
+     "damos,"
+    ],
+    [
+     "güero",
+     "güero"
+    ]
+   ],
+   "punct": "?",
+   "means": "What can we get you?",
+   "literal": [
+    [
+     "What"
+    ],
+    [
+     "to you"
+    ],
+    [
+     "we give,"
+    ],
+    [
+     "blondie"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "¿Qué le damo, güero?",
+    "¿Qué la damos, güero?"
+   ],
+   "gap": {
+    "index": 3,
+    "options": [
+     "güero",
+     "mesa",
+     "libro"
+    ]
+   },
+   "text": "¿Qué le damos, güero?"
+  },
+  {
+   "id": "mx-tianguis",
+   "topic": "shopping",
+   "concepts": [],
+   "chunks": [
+    "tianguis"
+   ],
+   "words": [
+    [
+     "Los"
+    ],
+    [
+     "domingos"
+    ],
+    [
+     "hay"
+    ],
+    [
+     "tianguis",
+     "tianguis"
+    ],
+    [
+     "en"
+    ],
+    [
+     "mi"
+    ],
+    [
+     "colonia",
+     "colonia"
+    ]
+   ],
+   "punct": ".",
+   "means": "On Sundays there's a street market in my neighborhood.",
+   "literal": [
+    [
+     "The"
+    ],
+    [
+     "Sundays"
+    ],
+    [
+     "there is"
+    ],
+    [
+     "street market"
+    ],
+    [
+     "in"
+    ],
+    [
+     "my"
+    ],
+    [
+     "neighborhood"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Las domingos hay tianguis en mi colonia.",
+    "Los domingos hay tianguis en mis colonia."
+   ],
+   "gap": {
+    "index": 3,
+    "options": [
+     "tianguis",
+     "mesa",
+     "libro"
+    ]
+   },
+   "text": "Los domingos hay tianguis en mi colonia."
+  },
+  {
+   "id": "mx-checar",
+   "topic": "work",
+   "concepts": [],
+   "chunks": [
+    "checar"
+   ],
+   "words": [
+    [
+     "Déjame"
+    ],
+    [
+     "checar",
+     "checar"
+    ],
+    [
+     "mi"
+    ],
+    [
+     "celular",
+     "celular"
+    ]
+   ],
+   "punct": ".",
+   "means": "Let me check my phone.",
+   "literal": [
+    [
+     "Let me"
+    ],
+    [
+     "check"
+    ],
+    [
+     "my"
+    ],
+    [
+     "cell phone"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "moved": [],
+   "wrong": [
+    "Déjame checo mi celular.",
+    "Déjame checar mis celular."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "checar",
+     "mesa",
+     "libro"
+    ]
+   },
+   "text": "Déjame checar mi celular."
+  },
+  {
+   "id": "mx-que-pedo",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "que-pedo",
+    "guey"
+   ],
+   "words": [
+    [
+     "¿Qué"
+    ],
+    [
+     "pedo,"
+    ],
+    [
+     "güey?",
+     "güey"
+    ],
+    [
+     "¿Todo"
+    ],
+    [
+     "bien"
+    ]
+   ],
+   "punct": "?",
+   "means": "What's up, dude? All good?",
+   "literal": [
+    [
+     "What"
+    ],
+    [
+     "fart,"
+    ],
+    [
+     "dude?"
+    ],
+    [
+     "All"
+    ],
+    [
+     "good"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "¿Qué pedo, güey? ¿Toda bien?",
+    "¿Qué pedo, güey? ¿Todo bueno?"
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "pedo,",
+     "mesa,",
+     "libro,"
+    ]
+   },
+   "text": "¿Qué pedo, güey? ¿Todo bien?"
+  }
+ ]
+}

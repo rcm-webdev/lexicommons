@@ -400,6 +400,9 @@
     "words-nl-strong",
     "words-nl-08",
     "path-nl"
+   ],
+   "es": [
+    "starter-es"
    ]
   },
   "optIn": [
@@ -437,7 +440,8 @@
    "starter-pt",
    "starter-it",
    "starter-ru",
-   "starter-ja"
+   "starter-ja",
+   "es-mx-cdmx-slang"
   ],
   "suggest": [
    "nl-culture-1",
@@ -466,7 +470,8 @@
    "nl-weather-1",
    "nl-weather-2",
    "nl-work-1",
-   "nl-work-2"
+   "nl-work-2",
+   "es-mx-cdmx-slang"
   ],
   "audio": {
    "starter-word-order": {
