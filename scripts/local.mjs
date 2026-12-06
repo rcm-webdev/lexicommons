@@ -172,7 +172,7 @@ async function run() {
   if (!Number.isInteger(port) || port < 1024 || port > 65535) stop("--port needs a port number from 1024 to 65535.");
   if (flag("port") && !(await isFree(port))) stop(`Port ${port} is in use. Pick another with --port.`);
   while (!(await isFree(port))) port++;
-  const origin = `http://localhost:${port}`;
+  const origin = process.env.LEXI_ORIGIN ?? `http://localhost:${port}`;
   copy.port = port;
   copy.signing ??= randomBytes(32).toString("hex");
   save(copy);
@@ -182,8 +182,8 @@ async function run() {
   await seedLibrary(copy);
 
   // The main site's config, with what's different here as variables. No store's app is registered for this address.
-  const args = ["dev", "--port", String(port), "--local-upstream", `localhost:${port}`, "--persist-to", STATE, "--log-level", "warn",
-    "--var", "GATE_ENABLED:false", "--var", `PUBLIC_ORIGIN:${origin}`, "--var", "RP_ID:localhost", "--var", `UPLOAD_SIGNING_SECRET:${copy.signing}`,
+  const args = ["dev", "--port", String(port), "--local-upstream", process.env.LEXI_RP_ID ?? `localhost:${port}`, ...(process.env.LEXI_RP_ID ? ["--upstream-protocol", "https"] : []), "--persist-to", STATE, "--log-level", "warn",
+    "--var", "GATE_ENABLED:false", "--var", `PUBLIC_ORIGIN:${origin}`, "--var", `RP_ID:${process.env.LEXI_RP_ID ?? "localhost"}`, "--var", `UPLOAD_SIGNING_SECRET:${copy.signing}`,
     "--var", "GOOGLE_CLIENT_ID:", "--var", "DROPBOX_APP_KEY:", "--var", "ONEDRIVE_CLIENT_ID:",
     // No account email: a copy sends none (the main site's Email Sending is for lexicommons.com).
     "--var", "EMAIL_FROM:",
