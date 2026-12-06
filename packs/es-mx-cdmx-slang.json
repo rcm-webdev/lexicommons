@@ -333,6 +333,8 @@
     "que-onda",
     "guey"
    ],
+   "text": "¿Qué onda, güey?",
+   "means": "What's up, dude?",
    "words": [
     [
      "¿Qué"
@@ -346,7 +348,6 @@
     ]
    ],
    "punct": "?",
-   "means": "What's up, dude?",
    "literal": [
     [
      "What"
@@ -375,8 +376,7 @@
      "mesa",
      "agua"
     ]
-   },
-   "text": "¿Qué onda, güey?"
+   }
   },
   {
    "id": "mx-guey",
@@ -385,6 +385,8 @@
    "chunks": [
     "guey"
    ],
+   "text": "Güey, ya llegué.",
+   "means": "Dude, I'm here.",
    "words": [
     [
      "Güey,",
@@ -398,7 +400,6 @@
     ]
    ],
    "punct": ".",
-   "means": "Dude, I'm here.",
    "literal": [
     [
      "Dude,"
@@ -430,8 +431,7 @@
      "Mesa,",
      "Libro,"
     ]
-   },
-   "text": "Güey, ya llegué."
+   }
   },
   {
    "id": "mx-chido",
@@ -440,6 +440,8 @@
    "chunks": [
     "chido"
    ],
+   "text": "Está bien chido tu carro.",
+   "means": "Your car is really cool.",
    "words": [
     [
      "Está"
@@ -459,7 +461,6 @@
     ]
    ],
    "punct": ".",
-   "means": "Your car is really cool.",
    "literal": [
     [
      "Is"
@@ -501,8 +502,7 @@
      "triste",
      "cerrado"
     ]
-   },
-   "text": "Está bien chido tu carro."
+   }
   },
   {
    "id": "mx-que-padre",
@@ -511,6 +511,8 @@
    "chunks": [
     "que-padre"
    ],
+   "text": "¡Qué padre está tu casa!",
+   "means": "Your house is so nice!",
    "words": [
     [
      "¡Qué"
@@ -530,7 +532,6 @@
     ]
    ],
    "punct": "!",
-   "means": "Your house is so nice!",
    "literal": [
     [
      "How"
@@ -570,8 +571,7 @@
      "mesa",
      "tarde"
     ]
-   },
-   "text": "¡Qué padre está tu casa!"
+   }
   },
   {
    "id": "mx-neta",
@@ -580,6 +580,8 @@
    "chunks": [
     "neta"
    ],
+   "text": "¿Neta? No te creo.",
+   "means": "Really? I don't believe you.",
    "words": [
     [
      "¿Neta?",
@@ -596,7 +598,6 @@
     ]
    ],
    "punct": ".",
-   "means": "Really? I don't believe you.",
    "literal": [
     [
      "Really?"
@@ -632,8 +633,7 @@
      "¿Mesa?",
      "¿Agua?"
     ]
-   },
-   "text": "¿Neta? No te creo."
+   }
   },
   {
    "id": "mx-la-neta",
@@ -642,6 +642,8 @@
    "chunks": [
     "neta"
    ],
+   "text": "La neta, no me gusta.",
+   "means": "Honestly, I don't like it.",
    "words": [
     [
      "La"
@@ -661,7 +663,6 @@
     ]
    ],
    "punct": ".",
-   "means": "Honestly, I don't like it.",
    "literal": [
     [
      "The truth,"
@@ -689,8 +690,7 @@
      "mesa,",
      "tarde,"
     ]
-   },
-   "text": "La neta, no me gusta."
+   }
   },
   {
    "id": "mx-no-manches",
@@ -699,6 +699,8 @@
    "chunks": [
     "no-manches"
    ],
+   "text": "¡No manches, ganaste!",
+   "means": "No way, you won!",
    "words": [
     [
      "¡No"
@@ -711,7 +713,6 @@
     ]
    ],
    "punct": "!",
-   "means": "No way, you won!",
    "literal": [
     [
      "No way,"
@@ -736,8 +737,7 @@
      "comes,",
      "tomas,"
     ]
-   },
-   "text": "¡No manches, ganaste!"
+   }
   },
   {
    "id": "mx-no-mames",
@@ -748,6 +748,8 @@
     "guey",
     "neta"
    ],
+   "text": "No mames, güey, ¿neta?",
+   "means": "No way, dude, really?",
    "words": [
     [
      "No"
@@ -765,7 +767,6 @@
     ]
    ],
    "punct": "?",
-   "means": "No way, dude, really?",
    "literal": [
     [
      "No way,"
@@ -794,8 +795,7 @@
      "comes,",
      "tomas,"
     ]
-   },
-   "text": "No mames, güey, ¿neta?"
+   }
   },
   {
    "id": "mx-chamba",
@@ -804,6 +804,8 @@
    "chunks": [
     "chamba"
    ],
+   "text": "Tengo mucha chamba hoy.",
+   "means": "I have a lot of work today.",
    "words": [
     [
      "Tengo"
@@ -820,7 +822,6 @@
     ]
    ],
    "punct": ".",
-   "means": "I have a lot of work today.",
    "literal": [
     [
      "I have"
@@ -853,8 +854,7 @@
      "cama",
      "puerta"
     ]
-   },
-   "text": "Tengo mucha chamba hoy."
+   }
   },
   {
    "id": "mx-chambear",
@@ -863,6 +863,8 @@
    "chunks": [
     "chamba"
    ],
+   "text": "Mañana no voy a chambear.",
+   "means": "I'm not going to work tomorrow.",
    "words": [
     [
      "Mañana"
@@ -882,7 +884,6 @@
     ]
    ],
    "punct": ".",
-   "means": "I'm not going to work tomorrow.",
    "literal": [
     [
      "Tomorrow"
@@ -913,8 +914,7 @@
      "mesa",
      "libro"
     ]
-   },
-   "text": "Mañana no voy a chambear."
+   }
   },
   {
    "id": "mx-lana",
@@ -924,6 +924,8 @@
     "lana",
     "guey"
    ],
+   "text": "No tengo lana, güey.",
+   "means": "I've got no money, dude.",
    "words": [
     [
      "No"
@@ -941,7 +943,6 @@
     ]
    ],
    "punct": ".",
-   "means": "I've got no money, dude.",
    "literal": [
     [
      "Not",
@@ -977,8 +978,7 @@
      "mesa,",
      "puerta,"
     ]
-   },
-   "text": "No tengo lana, güey."
+   }
   },
   {
    "id": "mx-varo",
@@ -987,6 +987,8 @@
    "chunks": [
     "varo"
    ],
+   "text": "¿Traes varo? Yo no traigo.",
+   "means": "Do you have cash on you? I don't.",
    "words": [
     [
      "¿Traes"
@@ -1006,7 +1008,6 @@
     ]
    ],
    "punct": ".",
-   "means": "Do you have cash on you? I don't.",
    "literal": [
     [
      "You bring"
@@ -1037,8 +1038,7 @@
      "mesa?",
      "libro?"
     ]
-   },
-   "text": "¿Traes varo? Yo no traigo."
+   }
   },
   {
    "id": "mx-chela",
@@ -1047,6 +1047,8 @@
    "chunks": [
     "chela"
    ],
+   "text": "Vamos por unas chelas.",
+   "means": "Let's go get some beers.",
    "words": [
     [
      "Vamos"
@@ -1063,7 +1065,6 @@
     ]
    ],
    "punct": ".",
-   "means": "Let's go get some beers.",
    "literal": [
     [
      "Let's go"
@@ -1096,8 +1097,7 @@
      "horas",
      "palabras"
     ]
-   },
-   "text": "Vamos por unas chelas."
+   }
   },
   {
    "id": "mx-aguas",
@@ -1106,6 +1106,8 @@
    "chunks": [
     "aguas"
    ],
+   "text": "¡Aguas! Viene un carro.",
+   "means": "Watch out! A car's coming.",
    "words": [
     [
      "¡Aguas!"
@@ -1121,7 +1123,6 @@
     ]
    ],
    "punct": ".",
-   "means": "Watch out! A car's coming.",
    "literal": [
     [
      "Watch out!"
@@ -1157,8 +1158,7 @@
      "¡Hola!",
      "¡Gracias!"
     ]
-   },
-   "text": "¡Aguas! Viene un carro."
+   }
   },
   {
    "id": "mx-fresa",
@@ -1167,6 +1167,8 @@
    "chunks": [
     "fresa"
    ],
+   "text": "Tu prima es bien fresa.",
+   "means": "Your cousin is really preppy.",
    "words": [
     [
      "Tu"
@@ -1186,7 +1188,6 @@
     ]
    ],
    "punct": ".",
-   "means": "Your cousin is really preppy.",
    "literal": [
     [
      "Your"
@@ -1223,8 +1224,7 @@
      "cerrado",
      "roto"
     ]
-   },
-   "text": "Tu prima es bien fresa."
+   }
   },
   {
    "id": "mx-ahorita",
@@ -1233,6 +1233,8 @@
    "chunks": [
     "ahorita"
    ],
+   "text": "Ahorita vengo.",
+   "means": "I'll be right back.",
    "words": [
     [
      "Ahorita",
@@ -1243,7 +1245,6 @@
     ]
    ],
    "punct": ".",
-   "means": "I'll be right back.",
    "literal": [
     [
      "In a bit",
@@ -1271,8 +1272,7 @@
      "Mesa",
      "Libro"
     ]
-   },
-   "text": "Ahorita vengo."
+   }
   },
   {
    "id": "mx-ahorita-no",
@@ -1281,6 +1281,8 @@
    "chunks": [
     "ahorita"
    ],
+   "text": "Ahorita no, gracias.",
+   "means": "Not right now, thanks.",
    "words": [
     [
      "Ahorita",
@@ -1294,7 +1296,6 @@
     ]
    ],
    "punct": ".",
-   "means": "Not right now, thanks.",
    "literal": [
     [
      "Right now"
@@ -1319,8 +1320,7 @@
      "Mesa",
      "Libro"
     ]
-   },
-   "text": "Ahorita no, gracias."
+   }
   },
   {
    "id": "mx-mande",
@@ -1329,6 +1329,8 @@
    "chunks": [
     "mande"
    ],
+   "text": "¿Mande? No te oí.",
+   "means": "Sorry? I didn't hear you.",
    "words": [
     [
      "¿Mande?"
@@ -1344,7 +1346,6 @@
     ]
    ],
    "punct": ".",
-   "means": "Sorry? I didn't hear you.",
    "literal": [
     [
      "Pardon?"
@@ -1380,8 +1381,7 @@
      "¿Mesa?",
      "¿Libro?"
     ]
-   },
-   "text": "¿Mande? No te oí."
+   }
   },
   {
    "id": "mx-orale",
@@ -1390,6 +1390,8 @@
    "chunks": [
     "orale"
    ],
+   "text": "¡Órale, qué rápido!",
+   "means": "Wow, that was fast!",
    "words": [
     [
      "¡Órale,"
@@ -1402,7 +1404,6 @@
     ]
    ],
    "punct": "!",
-   "means": "Wow, that was fast!",
    "literal": [
     [
      "Wow,"
@@ -1431,8 +1432,7 @@
      "¡Mesa,",
      "¡Libro,"
     ]
-   },
-   "text": "¡Órale, qué rápido!"
+   }
   },
   {
    "id": "mx-sale",
@@ -1441,6 +1441,8 @@
    "chunks": [
     "sale"
    ],
+   "text": "Sale, nos vemos a las cinco.",
+   "means": "OK, see you at five.",
    "words": [
     [
      "Sale,"
@@ -1462,7 +1464,6 @@
     ]
    ],
    "punct": ".",
-   "means": "OK, see you at five.",
    "literal": [
     [
      "Deal,"
@@ -1499,8 +1500,7 @@
      "mesa",
      "agua"
     ]
-   },
-   "text": "Sale, nos vemos a las cinco."
+   }
   },
   {
    "id": "mx-va",
@@ -1510,6 +1510,8 @@
     "va",
     "chela"
    ],
+   "text": "Va, yo llevo las chelas.",
+   "means": "Sounds good, I'll bring the beers.",
    "words": [
     [
      "Va,"
@@ -1529,7 +1531,6 @@
     ]
    ],
    "punct": ".",
-   "means": "Sounds good, I'll bring the beers.",
    "literal": [
     [
      "OK,"
@@ -1566,8 +1567,7 @@
      "lleva",
      "llevas"
     ]
-   },
-   "text": "Va, yo llevo las chelas."
+   }
   },
   {
    "id": "mx-chilango",
@@ -1576,6 +1576,8 @@
    "chunks": [
     "chilango"
    ],
+   "text": "Soy chilango, de la Roma.",
+   "means": "I'm from Mexico City, from the Roma neighborhood.",
    "words": [
     [
      "Soy"
@@ -1595,7 +1597,6 @@
     ]
    ],
    "punct": ".",
-   "means": "I'm from Mexico City, from the Roma neighborhood.",
    "literal": [
     [
      "I am"
@@ -1632,8 +1633,7 @@
      "mesa,",
      "libro,"
     ]
-   },
-   "text": "Soy chilango, de la Roma."
+   }
   },
   {
    "id": "mx-cuate",
@@ -1642,6 +1642,8 @@
    "chunks": [
     "cuate"
    ],
+   "text": "Es mi cuate de la prepa.",
+   "means": "He's my buddy from high school.",
    "words": [
     [
      "Es"
@@ -1665,7 +1667,6 @@
     ]
    ],
    "punct": ".",
-   "means": "He's my buddy from high school.",
    "literal": [
     [
      "He is"
@@ -1706,8 +1707,7 @@
      "mesa",
      "llave"
     ]
-   },
-   "text": "Es mi cuate de la prepa."
+   }
   },
   {
    "id": "mx-carnal",
@@ -1716,6 +1716,8 @@
    "chunks": [
     "carnal"
    ],
+   "text": "¿Qué pasó, carnal?",
+   "means": "What's up, bro?",
    "words": [
     [
      "¿Qué"
@@ -1729,7 +1731,6 @@
     ]
    ],
    "punct": "?",
-   "means": "What's up, bro?",
    "literal": [
     [
      "What"
@@ -1758,8 +1759,7 @@
      "mesa",
      "agua"
     ]
-   },
-   "text": "¿Qué pasó, carnal?"
+   }
   },
   {
    "id": "mx-chavo",
@@ -1768,6 +1768,8 @@
    "chunks": [
     "chavo"
    ],
+   "text": "Ese chavo trabaja aquí.",
+   "means": "That young guy works here.",
    "words": [
     [
      "Ese"
@@ -1784,7 +1786,6 @@
     ]
    ],
    "punct": ".",
-   "means": "That young guy works here.",
    "literal": [
     [
      "That"
@@ -1817,8 +1818,7 @@
      "libro",
      "café"
     ]
-   },
-   "text": "Ese chavo trabaja aquí."
+   }
   },
   {
    "id": "mx-chamaco",
@@ -1827,6 +1827,8 @@
    "chunks": [
     "chamaco"
    ],
+   "text": "Los chamacos están jugando afuera.",
+   "means": "The kids are playing outside.",
    "words": [
     [
      "Los"
@@ -1846,7 +1848,6 @@
     ]
    ],
    "punct": ".",
-   "means": "The kids are playing outside.",
    "literal": [
     [
      "The"
@@ -1883,8 +1884,7 @@
      "libros",
      "cafés"
     ]
-   },
-   "text": "Los chamacos están jugando afuera."
+   }
   },
   {
    "id": "mx-pesero",
@@ -1893,6 +1893,8 @@
    "chunks": [
     "pesero"
    ],
+   "text": "Me voy en pesero.",
+   "means": "I'm taking the microbus.",
    "words": [
     [
      "Me"
@@ -1909,7 +1911,6 @@
     ]
    ],
    "punct": ".",
-   "means": "I'm taking the microbus.",
    "literal": [
     [
      "Myself"
@@ -1937,8 +1938,7 @@
      "mesa",
      "café"
     ]
-   },
-   "text": "Me voy en pesero."
+   }
   },
   {
    "id": "mx-chafa",
@@ -1947,6 +1947,8 @@
    "chunks": [
     "chafa"
    ],
+   "text": "Este cargador está bien chafa.",
+   "means": "This charger is really cheap and crappy.",
    "words": [
     [
      "Este"
@@ -1966,7 +1968,6 @@
     ]
    ],
    "punct": ".",
-   "means": "This charger is really cheap and crappy.",
    "literal": [
     [
      "This"
@@ -2003,8 +2004,7 @@
      "feliz",
      "listo"
     ]
-   },
-   "text": "Este cargador está bien chafa."
+   }
   },
   {
    "id": "mx-que-gacho",
@@ -2013,6 +2013,8 @@
    "chunks": [
     "que-gacho"
    ],
+   "text": "¡Qué gacho, te dejaron plantado!",
+   "means": "That's so mean, they stood you up!",
    "words": [
     [
      "¡Qué"
@@ -2032,7 +2034,6 @@
     ]
    ],
    "punct": "!",
-   "means": "That's so mean, they stood you up!",
    "literal": [
     [
      "How"
@@ -2072,8 +2073,7 @@
      "mesa,",
      "libro,"
     ]
-   },
-   "text": "¡Qué gacho, te dejaron plantado!"
+   }
   },
   {
    "id": "mx-que-hueva",
@@ -2082,6 +2082,8 @@
    "chunks": [
     "que-hueva"
    ],
+   "text": "¡Qué hueva ir a la junta!",
+   "means": "What a drag to go to the meeting!",
    "words": [
     [
      "¡Qué"
@@ -2105,7 +2107,6 @@
     ]
    ],
    "punct": "!",
-   "means": "What a drag to go to the meeting!",
    "literal": [
     [
      "What"
@@ -2146,8 +2147,7 @@
      "mesa",
      "agua"
     ]
-   },
-   "text": "¡Qué hueva ir a la junta!"
+   }
   },
   {
    "id": "mx-crudo",
@@ -2156,6 +2156,8 @@
    "chunks": [
     "estar-crudo"
    ],
+   "text": "Estoy bien crudo, no tomo nada.",
+   "means": "I'm so hungover, I'm not drinking anything.",
    "words": [
     [
      "Estoy"
@@ -2178,7 +2180,6 @@
     ]
    ],
    "punct": ".",
-   "means": "I'm so hungover, I'm not drinking anything.",
    "literal": [
     [
      "I am"
@@ -2212,8 +2213,7 @@
      "mesa,",
      "libro,"
     ]
-   },
-   "text": "Estoy bien crudo, no tomo nada."
+   }
   },
   {
    "id": "mx-un-chorro",
@@ -2222,6 +2222,8 @@
    "chunks": [
     "un-chorro"
    ],
+   "text": "Había un chorro de gente.",
+   "means": "There were tons of people.",
    "words": [
     [
      "Había"
@@ -2241,7 +2243,6 @@
     ]
    ],
    "punct": ".",
-   "means": "There were tons of people.",
    "literal": [
     [
      "There was"
@@ -2278,8 +2279,7 @@
      "libro",
      "café"
     ]
-   },
-   "text": "Había un chorro de gente."
+   }
   },
   {
    "id": "mx-como-ves",
@@ -2288,6 +2288,8 @@
    "chunks": [
     "como-ves"
    ],
+   "text": "Vamos al cine, ¿cómo ves?",
+   "means": "Let's go to the movies, what do you think?",
    "words": [
     [
      "Vamos"
@@ -2306,7 +2308,6 @@
     ]
    ],
    "punct": "?",
-   "means": "Let's go to the movies, what do you think?",
    "literal": [
     [
      "Let's go"
@@ -2343,8 +2344,7 @@
      "vez",
      "ver"
     ]
-   },
-   "text": "Vamos al cine, ¿cómo ves?"
+   }
   },
   {
    "id": "mx-esta-canon",
@@ -2353,6 +2353,8 @@
    "chunks": [
     "esta-canon"
    ],
+   "text": "Está cañón el tráfico hoy.",
+   "means": "The traffic is brutal today.",
    "words": [
     [
      "Está"
@@ -2372,7 +2374,6 @@
     ]
    ],
    "punct": ".",
-   "means": "The traffic is brutal today.",
    "literal": [
     [
      "Is"
@@ -2414,8 +2415,7 @@
      "mesa",
      "libro"
     ]
-   },
-   "text": "Está cañón el tráfico hoy."
+   }
   },
   {
    "id": "mx-me-late",
@@ -2424,6 +2424,8 @@
    "chunks": [
     "me-late"
    ],
+   "text": "Me late ese plan.",
+   "means": "I like that plan.",
    "words": [
     [
      "Me"
@@ -2439,7 +2441,6 @@
     ]
    ],
    "punct": ".",
-   "means": "I like that plan.",
    "literal": [
     [
      "To me"
@@ -2467,8 +2468,7 @@
      "mesa",
      "libro"
     ]
-   },
-   "text": "Me late ese plan."
+   }
   },
   {
    "id": "mx-me-cae-bien",
@@ -2477,6 +2477,8 @@
    "chunks": [
     "me-cae-bien"
    ],
+   "text": "Tu novia me cae bien.",
+   "means": "I like your girlfriend.",
    "words": [
     [
      "Tu"
@@ -2495,7 +2497,6 @@
     ]
    ],
    "punct": ".",
-   "means": "I like your girlfriend.",
    "literal": [
     [
      "Your"
@@ -2526,8 +2527,7 @@
      "come",
      "toma"
     ]
-   },
-   "text": "Tu novia me cae bien."
+   }
   },
   {
    "id": "mx-ni-modo",
@@ -2536,6 +2536,8 @@
    "chunks": [
     "ni-modo"
    ],
+   "text": "Ni modo, otro día será.",
+   "means": "Oh well, another day then.",
    "words": [
     [
      "Ni"
@@ -2554,7 +2556,6 @@
     ]
    ],
    "punct": ".",
-   "means": "Oh well, another day then.",
    "literal": [
     [
      "Not even"
@@ -2591,8 +2592,7 @@
      "mesa,",
      "agua,"
     ]
-   },
-   "text": "Ni modo, otro día será."
+   }
   },
   {
    "id": "mx-de-pelos",
@@ -2601,6 +2601,8 @@
    "chunks": [
     "de-pelos"
    ],
+   "text": "La fiesta estuvo de pelos.",
+   "means": "The party was awesome.",
    "words": [
     [
      "La"
@@ -2619,7 +2621,6 @@
     ]
    ],
    "punct": ".",
-   "means": "The party was awesome.",
    "literal": [
     [
      "The"
@@ -2656,8 +2657,7 @@
      "mesas",
      "llaves"
     ]
-   },
-   "text": "La fiesta estuvo de pelos."
+   }
   },
   {
    "id": "mx-no-hay-bronca",
@@ -2666,6 +2666,8 @@
    "chunks": [
     "no-hay-bronca"
    ],
+   "text": "No hay bronca, yo te ayudo.",
+   "means": "No problem, I'll help you.",
    "words": [
     [
      "No"
@@ -2688,7 +2690,6 @@
     ]
    ],
    "punct": ".",
-   "means": "No problem, I'll help you.",
    "literal": [
     [
      "Not"
@@ -2722,8 +2723,7 @@
      "mesa,",
      "libro,"
     ]
-   },
-   "text": "No hay bronca, yo te ayudo."
+   }
   },
   {
    "id": "mx-al-chile",
@@ -2732,6 +2732,8 @@
    "chunks": [
     "al-chile"
    ],
+   "text": "Al chile, no quiero ir.",
+   "means": "Honestly, I don't want to go.",
    "words": [
     [
      "Al"
@@ -2750,7 +2752,6 @@
     ]
    ],
    "punct": ".",
-   "means": "Honestly, I don't want to go.",
    "literal": [
     [
      "To the"
@@ -2781,8 +2782,7 @@
      "mesa,",
      "libro,"
     ]
-   },
-   "text": "Al chile, no quiero ir."
+   }
   },
   {
    "id": "mx-chance",
@@ -2791,6 +2791,8 @@
    "chunks": [
     "chance"
    ],
+   "text": "Chance y llueve más tarde.",
+   "means": "It might rain later.",
    "words": [
     [
      "Chance",
@@ -2810,7 +2812,6 @@
     ]
    ],
    "punct": ".",
-   "means": "It might rain later.",
    "literal": [
     [
      "Chance"
@@ -2841,8 +2842,7 @@
      "Mesa",
      "Libro"
     ]
-   },
-   "text": "Chance y llueve más tarde."
+   }
   },
   {
    "id": "mx-jalas",
@@ -2851,6 +2851,8 @@
    "chunks": [
     "jalas"
    ],
+   "text": "Vamos a la playa, ¿jalas?",
+   "means": "We're going to the beach, are you in?",
    "words": [
     [
      "Vamos"
@@ -2869,7 +2871,6 @@
     ]
    ],
    "punct": "?",
-   "means": "We're going to the beach, are you in?",
    "literal": [
     [
      "We go"
@@ -2906,8 +2907,7 @@
      "¿mesas",
      "¿libros"
     ]
-   },
-   "text": "Vamos a la playa, ¿jalas?"
+   }
   },
   {
    "id": "mx-que-oso",
@@ -2916,6 +2916,8 @@
    "chunks": [
     "que-oso"
    ],
+   "text": "¡Qué oso! Me caí en la calle.",
+   "means": "How embarrassing! I fell in the street.",
    "words": [
     [
      "¡Qué"
@@ -2941,7 +2943,6 @@
     ]
    ],
    "punct": ".",
-   "means": "How embarrassing! I fell in the street.",
    "literal": [
     [
      "How"
@@ -2978,8 +2979,7 @@
      "mesa!",
      "libro!"
     ]
-   },
-   "text": "¡Qué oso! Me caí en la calle."
+   }
   },
   {
    "id": "mx-ya-valio",
@@ -2988,6 +2988,8 @@
    "chunks": [
     "ya-valio"
    ],
+   "text": "Ya valió, se nos fue el camión.",
+   "means": "It's over, we missed the bus.",
    "words": [
     [
      "Ya"
@@ -3013,7 +3015,6 @@
     ]
    ],
    "punct": ".",
-   "means": "It's over, we missed the bus.",
    "literal": [
     [
      "Already"
@@ -3050,8 +3051,7 @@
      "mesa",
      "agua"
     ]
-   },
-   "text": "Ya valió, se nos fue el camión."
+   }
   },
   {
    "id": "mx-me-vale",
@@ -3060,6 +3060,8 @@
    "chunks": [
     "me-vale"
    ],
+   "text": "Me vale lo que digan.",
+   "means": "I don't care what they say.",
    "words": [
     [
      "Me"
@@ -3078,7 +3080,6 @@
     ]
    ],
    "punct": ".",
-   "means": "I don't care what they say.",
    "literal": [
     [
      "To me"
@@ -3106,8 +3107,7 @@
      "mesa",
      "libro"
     ]
-   },
-   "text": "Me vale lo que digan."
+   }
   },
   {
    "id": "mx-aguitado",
@@ -3116,6 +3116,8 @@
    "chunks": [
     "aguitado"
    ],
+   "text": "Anda agüitado por el examen.",
+   "means": "He's bummed about the exam.",
    "words": [
     [
      "Anda"
@@ -3135,7 +3137,6 @@
     ]
    ],
    "punct": ".",
-   "means": "He's bummed about the exam.",
    "literal": [
     [
      "He goes around"
@@ -3172,8 +3173,7 @@
      "cerrado",
      "roto"
     ]
-   },
-   "text": "Anda agüitado por el examen."
+   }
   },
   {
    "id": "mx-te-rifaste",
@@ -3182,6 +3182,8 @@
    "chunks": [
     "te-rifaste"
    ],
+   "text": "¡Te rifaste con la comida!",
+   "means": "You nailed it with the food!",
    "words": [
     [
      "¡Te"
@@ -3201,7 +3203,6 @@
     ]
    ],
    "punct": "!",
-   "means": "You nailed it with the food!",
    "literal": [
     [
      "Yourself"
@@ -3232,8 +3233,7 @@
      "mesa",
      "libro"
     ]
-   },
-   "text": "¡Te rifaste con la comida!"
+   }
   },
   {
    "id": "mx-platicar",
@@ -3242,6 +3242,8 @@
    "chunks": [
     "platicar"
    ],
+   "text": "Ven, vamos a platicar un rato.",
+   "means": "Come on, let's chat for a while.",
    "words": [
     [
      "Ven,"
@@ -3264,7 +3266,6 @@
     ]
    ],
    "punct": ".",
-   "means": "Come on, let's chat for a while.",
    "literal": [
     [
      "Come,"
@@ -3305,8 +3306,7 @@
      "mesa",
      "libro"
     ]
-   },
-   "text": "Ven, vamos a platicar un rato."
+   }
   },
   {
    "id": "mx-botana",
@@ -3315,6 +3315,8 @@
    "chunks": [
     "botana"
    ],
+   "text": "Pásame la botana, porfa.",
+   "means": "Pass me the snacks, please.",
    "words": [
     [
      "Pásame"
@@ -3332,7 +3334,6 @@
     ]
    ],
    "punct": ".",
-   "means": "Pass me the snacks, please.",
    "literal": [
     [
      "Pass me"
@@ -3365,8 +3366,7 @@
      "noche,",
      "hora,"
     ]
-   },
-   "text": "Pásame la botana, porfa."
+   }
   },
   {
    "id": "mx-antro",
@@ -3375,6 +3375,8 @@
    "chunks": [
     "antro"
    ],
+   "text": "El viernes vamos al antro.",
+   "means": "On Friday we're going to the club.",
    "words": [
     [
      "El"
@@ -3394,7 +3396,6 @@
     ]
    ],
    "punct": ".",
-   "means": "On Friday we're going to the club.",
    "literal": [
     [
      "The"
@@ -3431,8 +3432,7 @@
      "agua",
      "mesa"
     ]
-   },
-   "text": "El viernes vamos al antro."
+   }
   },
   {
    "id": "mx-chamarra",
@@ -3441,6 +3441,8 @@
    "chunks": [
     "chamarra"
    ],
+   "text": "Llévate una chamarra, hace frío.",
+   "means": "Take a jacket, it's cold.",
    "words": [
     [
      "Llévate"
@@ -3460,7 +3462,6 @@
     ]
    ],
    "punct": ".",
-   "means": "Take a jacket, it's cold.",
    "literal": [
     [
      "Take yourself"
@@ -3491,8 +3492,7 @@
      "mesa,",
      "hora,"
     ]
-   },
-   "text": "Llévate una chamarra, hace frío."
+   }
   },
   {
    "id": "mx-guero",
@@ -3501,6 +3501,8 @@
    "chunks": [
     "guero"
    ],
+   "text": "¿Qué le damos, güero?",
+   "means": "What can we get you?",
    "words": [
     [
      "¿Qué"
@@ -3517,7 +3519,6 @@
     ]
    ],
    "punct": "?",
-   "means": "What can we get you?",
    "literal": [
     [
      "What"
@@ -3545,8 +3546,7 @@
      "mesa",
      "libro"
     ]
-   },
-   "text": "¿Qué le damos, güero?"
+   }
   },
   {
    "id": "mx-tianguis",
@@ -3555,6 +3555,8 @@
    "chunks": [
     "tianguis"
    ],
+   "text": "Los domingos hay tianguis en mi colonia.",
+   "means": "On Sundays there's a street market in my neighborhood.",
    "words": [
     [
      "Los"
@@ -3581,7 +3583,6 @@
     ]
    ],
    "punct": ".",
-   "means": "On Sundays there's a street market in my neighborhood.",
    "literal": [
     [
      "The"
@@ -3618,8 +3619,7 @@
      "mesa",
      "libro"
     ]
-   },
-   "text": "Los domingos hay tianguis en mi colonia."
+   }
   },
   {
    "id": "mx-checar",
@@ -3628,6 +3628,8 @@
    "chunks": [
     "checar"
    ],
+   "text": "Déjame checar mi celular.",
+   "means": "Let me check my phone.",
    "words": [
     [
      "Déjame"
@@ -3645,7 +3647,6 @@
     ]
    ],
    "punct": ".",
-   "means": "Let me check my phone.",
    "literal": [
     [
      "Let me"
@@ -3678,8 +3679,7 @@
      "mesa",
      "libro"
     ]
-   },
-   "text": "Déjame checar mi celular."
+   }
   },
   {
    "id": "mx-que-pedo",
@@ -3689,6 +3689,8 @@
     "que-pedo",
     "guey"
    ],
+   "text": "¿Qué pedo, güey? ¿Todo bien?",
+   "means": "What's up, dude? All good?",
    "words": [
     [
      "¿Qué"
@@ -3708,7 +3710,6 @@
     ]
    ],
    "punct": "?",
-   "means": "What's up, dude? All good?",
    "literal": [
     [
      "What"
@@ -3739,8 +3740,7 @@
      "mesa,",
      "libro,"
     ]
-   },
-   "text": "¿Qué pedo, güey? ¿Todo bien?"
+   }
   }
  ]
 }
